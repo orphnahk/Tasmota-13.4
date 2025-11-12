@@ -25,12 +25,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Install clang compiler
-        run: |
-          sudo apt-get install -f clang          
-      - name: Fix Berry permissions
-        run: chmod +x lib/libesp32/berry/tools/coc/coc
-      - name: Make Berry and Tasmota Berry code
+          
         run: |
           cd lib/libesp32/berry
           make

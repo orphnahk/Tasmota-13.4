@@ -25,7 +25,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-          
+      
+      - name: Make Berry and Tasmota Berry code
         run: |
           cd lib/libesp32/berry
           make
